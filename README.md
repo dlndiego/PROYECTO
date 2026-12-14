@@ -47,7 +47,7 @@ Para crear una entidad relacion para la empresa necesitaremos:
 
 ![](IMG/EMPRESA.png)
 
-___
+---
 
 | Tipo | Tabla / Entidad | Clave Primaria (PK) | Claves Foráneas (FK) | Campos / Atributos |
 | :--- | :--- | :--- | :--- | :--- |
@@ -60,3 +60,8 @@ ___
 | **Entidad / Relación** | `PRODUCTOS` | `id_producto` | `id_proveedor` -> `PROVEEDORES`, `id_empresa` -> `EMPRESA` | |
 | **Entidad Dependiente** | `VENTAS` | `id_venta` | `id_cliente` -> `REGISTRADOS` | |
 | **Tabla Intermedia** | `DETALLE_VENTA` *(Contiene)* | (`id_venta`, `id_producto`) | `id_venta` -> `VENTAS`, `id_producto` -> `PRODUCTOS` | |
+
+---
+
+Este va a ser el siguiente diseño para nuestro proyecto **DEEP SOUND**.
+
